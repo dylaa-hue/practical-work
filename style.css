@@ -1,0 +1,23 @@
+body {
+	
+body.dark {
+  background-color: #101c2e;
+  background-image:
+    linear-gradient(180deg, rgba(10, 25, 45, 0.62), rgba(10, 25, 45, 0.78)),
+    url("me.jpg");
+  color: #e6f0fa;
+}
+
+
+.theme-btn:hover { background: #6cb6ef; }
+
+body.dark h1 { color: #9fd0ff; }
+body.dark h2.section-title { color: #cfe6fb; }
+body.dark .navbar { background: linear-gradient(90deg, #0b1f38, #163457); }
+body.dark .kotak { background: linear-gradient(135deg, #1b3a5c, #12283f, #0c1d31); }
+body.dark .resume { background: #1b2a3d; border-color: #2c445e; }
+body.dark .clock-card, body.dark .clock-strip { background: #1b2a3d; border-color: #2c445e; }
+body.dark .clock-time { color: #9fd0ff; }
+body.dark .lang-tag { background: #243c57; color: #cfe6fb; }
+body.dark .tl-title { color: #e6f0fa; }
+body.dark .muted, body.dark .intro-quote, body.dark .tl-org, body.dark .goal-text { color: #a9c3da; }
