@@ -1,40 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NUR ADILAH</title>
-
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
- <nav class="site-nav">
-   <a href="index.html">First Page</a>
-   <a href="profile.html">Profile</a>
-   <a href="card.html">Card</a>
- <nav>
- 
- <header class="site-nav">
-   <h1>My First Web Page</h1>
- </header>
- 
- <main class="page-content">
-   <p id="greeting"></p>
-   
-   <p>My favourite hobby is listening kpop music and watching drama. I enjoy it because it can be a place where I feel calm when my feelings are confused, and I usually do it when i feel bored and when have a leisure time.</p>
-   
- <ul>
-   <li>HTML</li>
-   <li>CSS</li>
-   <li>JavaScript</li>
- </ul>
- 
- <div class="photo"><img src="cat.jpg" alt="cat" width="200" height="250"></div>
- 
-<p><a href="https://www.goggle.com/">Visit Google</a></p>
+<header class="top-bar">
+  <!--Left-->
+  <button id="theme-button" class="circle-button" type="button" aria-label="Switch dark or light mode">&#9790;</button>
+  <!--Centre-->
+  <h1 class="site-name">NUR ADILAH BINTI ADNAN</p>
+   <!--Right-->
+ <nav class="menu">
+  <a class="circle-button" href="index.html"  aria-label="Home">&#127968;</a>
+  <a class="circle-button" href="profile.html" aria-label="Profile">&#128100;</a>
+  <a class="oval-button" href="card.html">CARD</a>
+ </nav>
+</header>
 
- </main>
+<main class="page">
+
+<section class="banner">
+  <h1 class="banner-title">My First Web Page</h1>
+  
+  <div class="banner-text">
+	<p>A picture of a cat</p>
+	<p>Cats are playful, curious and love to sleep.</p>
+	<a href="htttps://www.google.com/" target="_blank" rel="noopener">Visit Google</a>
+  </div>
+  
+  <div class="banner-class">
+    <img class="cat-photo" src="cat.jpg" alt="cat">
+	  <div class="contact">
+	    <a class="circle-button" href="mailto:nuradilah090708@gmail.com" aria-label="Email me">&#128233;</a>
+      </div>
+  </div>
+</section>
+
+<div class="two-boxes">
+  <section class="box">
+    <h2>About Me</h2>
+    <p>TeuHi! I'm Nur Adilah, a Diploma in Information Technology student at Politeknik METrO Kuala Lumpur.</p>
+    <p>My favourite hobbies include exploring different cultures, enjoying meaningful stories, and discoveringnew music.</p>
+    <p>I am currently learning:</p>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+  </section>
+
+  <section class="box">
+    <h2>Technical Skills</h2>
+      <table class="skills-table">
+        <thead>
+          <tr><th>SKILL</th><th>PROFICIENCY</th></tr>
+        </thead>
+          <tbody>
+          <tr><td>HTML</td><td>INTERMEDIATE</td></tr>
+          <tr><td>CSS</td><td>BEGINNER</td></tr>
+          <tr><td>JAVASCRIPT</td><td>BEGINNER</td></tr>
+          </tbody>
+      </table>
+   </section>
+</div>
+</main>
+
+<footer class="bottom-bar">
+    <button id="feedback-button" class="oval-button" type="button">Feedback</button>
+    <p>&copy; 2027 NUR ADILAH</p>
+</footer>
+
+<dialog id="feedback-box" aria-labelledby="feedback-title">
+  <form id="feedback-form" method="dialog">
+    <h2 id="feedback-title">Give me feedback</h2>
+    <label for="visitor-name">Your name</label>
+    <input id="visitor-name" type="text" required>
+    <label for="visitor-comment">Your comment</label>
+    <textarea id="visitor-comment" rows="4" required></textarea>
+    <button class="oval-button" type="submit">Send</button>
+    <button id="close-feedback" class="oval-button" type="button">Close</button>
+  </form>
+</dialog>
 
 <script src="script.js"></script>
 

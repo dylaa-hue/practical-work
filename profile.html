@@ -1,28 +1,114 @@
 <html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-<title>NUR ADILAH</title>
-
+<title>My Profile</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-   <header class="navbar">
-    <div class="logo">NUR ADILAH BINTI ADNAN</div>
-   <nav class="menu">
-	<button class="menu-btn" data-page="index.html" onclick="GoToPage('index.html')">Home</button>
-    <button class="menu-btn" data-page="profile.html" onclick="GoToPage('profile.html')">Profile</button>
-	<button class="menu-btn" data-page="card.html" onclick="GotoPage('card.html')">Card</button>
-	<button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle dark mode">&#9790;</button>
-   </nav>
-   </header>
-   <main class="page">
-   <div class="kotak">
+<header class="top-bar">
+  <!--Left-->
+  <button id="theme-button" class="circle-button" type="button" aria-label="Switch dark or light mode">&#9790;</button>
+  <!--Centre-->
+  <h1 class="site-name">NUR ADILAH BINTI ADNAN</p>
+   <!--Right-->
+ <nav class="menu">
+  <a class="circle-button" href="index.html"  aria-label="Home">&#127968;</a>
+  <a class="circle-button" href="profile.html" aria-label="Profile">&#128100;</a>
+  <a class="oval-button" href="card.html">CARD</a>
+ </nav>
+</header>
 
-<p class="center">
-<button class="testbtn" onclick="GoToPage('card.html')">More &#8594;</button>
-</p></main>
+<main class="page">
+
+<section class="box profile-box">
+  <img class="profile-photo" src="dila.jpg" alt="my photo">
+    <div>
+      <p><strong>NAME:</strong> NUR ADILAH BINTI ADNAN</p>
+      <p><strong>DATE OF BIRTH:</strong> 09 JULY 2008</p>
+      <p>Student of Politeknik METrO Kuala Lumpur</p>
+      <p>Diploma in Information Technology</p>
+      </div>
+</section>
+
+<div class="two-boxes">
+
+<section class="box">
+  <h2>My Social Media</h2>
+  <a class="social-button" href="https://www.instagram.com/nr.xdilh" target="_blank" rel="noopener">
+    <strong>Instagram</strong>
+    <span>nr.xdilh</span>
+  </a>
+  <a class="social-button" href="https://www.tiktok.com/@aa.dilh" target="_blank" rel="noopener">
+    <strong>TikTok</strong>
+    <span>aa.dilh</span>
+  </a>
+  <a class="social-button" href="https://www.roblox.com/search/users?keyword=nr.xdilh0" target="_blank" rel="noopener">
+    <strong>Roblox</strong>
+    <span>nr.xdilh0</span>
+  </a>
+</section>
+
+<section class="box">
+  <h2>My Skills</h2>
+
+    <div class="skill-row">
+       <span>HTML &amp; CSS (35%)</span>
+       <span class="skill-label">WEB DESIGN</span>
+    </div>
+    <div class="bar"><div class="bar-fill" style="width: 35%"></div></div>
+
+    <div class="skill-row">
+       <span>C++ (75%)</span>
+       <span class="skill-label">PROGRAMMING</span>
+    </div>
+    <div class="bar"><div class="bar-fill" style="width: 75%"></div></div>
+</section>
+
+<section class="box">
+   <h2>About Me</h2>
+    <p>I am an Information Technology student who enjoys learning web design and programming. I want to improve my skills by building useful and attractive websites.</p>
+</section>
+
+<section class="box">
+   <h2>My Top Three Skills</h2>
+    <ol>
+      <li>C++</li>
+      <li>HTML</li>
+      <li>CSS</li>
+    </ol>
+    <table>
+      <thead>
+        <tr><th>Skill</th><th>Proficiency</th></tr>
+      </thead>
+    <tbody>
+      <tr><td>C++</td><td>Intermediate</td></tr>
+        <tr><td>HTML</td><td>Intermediate</td></tr>
+        <tr><td>CSS</td><td>Beginner</td></tr>
+    </tbody>
+    </table>
+</section>
+
+</div>
+</main>
+
+<footer class="bottom-bar">
+    <button id="feedback-button" class="oval-button" type="button">Feedback</button>
+    <p>&copy; 2027 NUR ADILAH</p>
+</footer>
+
+<dialog id="feedback-box" aria-labelledby="feedback-title">
+  <form id="feedback-form" method="dialog">
+    <h2 id="feedback-title">Give me feedback</h2>
+    <label for="visitor-name">Your name</label>
+    <input id="visitor-name" type="text" required>
+    <label for="visitor-comment">Your comment</label>
+    <textarea id="visitor-comment" rows="4" required></textarea>
+    <button class="oval-button" type="submit">Send</button>
+    <button id="close-feedback" class="oval-button" type="button">Close</button>
+  </form>
+</dialog>
 
 <script src="script.js"></script>
 
